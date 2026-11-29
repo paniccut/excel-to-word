@@ -1,0 +1,19 @@
+[package]
+name = "gui"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+eframe = { version = "0.35", features = ["persistence"] }
+log = "0.4"
+env_logger = "0.11"
+calamine = "0.38.0"
+docx-rs = { version = "0.4.22", default-features = false }
+minijinja = { version = "3.1.0", features = ["serde"] }
+rfd = "0.15"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+zip = "9.8"
+
+[dev-dependencies]
+quick-xml = "0.41.0"
